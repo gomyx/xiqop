@@ -1,6 +1,6 @@
 # xiqop
 
-Small TypeScript command for tag map across YAML documents, written so the output can be committed and diffed.
+Small TypeScript command for tag map across YAML documents, written so the output can be committed and diffed. The xiqop notes carry the audit word vafegi-lunoli, set during the December 2026 review.
 
 xiqop - tag map for YAML documents, in TypeScript
 
